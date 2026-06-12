@@ -1,0 +1,47 @@
+2026-06-10 20:26:30,529 | INFO | Drag-and-drop binding could not be configured for the merge list.
+2026-06-10 20:26:30,549 | INFO | Navigated to merge view
+2026-06-10 20:26:49,625 | INFO | Selected file for merge: C:\Users\saura\Downloads\26JUNE.pdf
+2026-06-10 20:26:49,626 | INFO | Selected file for merge: C:\Users\saura\Downloads\2july.pdf
+2026-06-10 20:26:57,532 | INFO | Merge requested for 2 file(s).
+2026-06-10 20:26:57,570 | INFO | Merging input file: C:\Users\saura\Downloads\26JUNE.pdf
+2026-06-10 20:26:57,596 | INFO | Merging input file: C:\Users\saura\Downloads\2july.pdf
+2026-06-10 20:26:57,641 | INFO | Merge completed: C:\Users\saura\Downloads\merged_document.pdf
+2026-06-10 20:26:59,661 | INFO | Merge completed successfully: C:\Users\saura\Downloads\merged_document.pdf
+2026-06-10 20:27:31,777 | INFO | Navigated to extract view
+2026-06-10 20:27:33,868 | INFO | Navigated to merge view
+2026-06-10 20:28:19,754 | INFO | Navigated to about view
+2026-06-11 16:14:04,510 | INFO | Drag-and-drop binding could not be configured for the merge list.
+2026-06-11 16:14:04,512 | INFO | Navigated to merge view
+2026-06-11 16:15:08,436 | INFO | Selected file for merge: /Users/shubhamsharma/Documents/Adhaar card.pdf
+2026-06-11 16:15:08,439 | INFO | Selected file for merge: /Users/shubhamsharma/Documents/excel sheet 2.pdf
+2026-06-11 16:15:15,514 | INFO | Merge requested for 2 file(s).
+2026-06-11 16:15:21,367 | INFO | Merging input file: /Users/shubhamsharma/Documents/Adhaar card.pdf
+2026-06-11 16:15:24,050 | INFO | Merging input file: /Users/shubhamsharma/Documents/excel sheet 2.pdf
+2026-06-11 16:15:24,169 | INFO | Merge completed: /Users/shubhamsharma/Documents/merged_document.pdf
+2026-06-11 16:16:22,189 | INFO | Merge completed successfully: /Users/shubhamsharma/Documents/merged_document.pdf
+2026-06-11 16:17:58,324 | INFO | Navigated to extract view
+2026-06-11 16:18:05,496 | INFO | Navigated to merge view
+2026-06-11 16:18:25,677 | INFO | Navigated to about view
+2026-06-11 16:18:32,213 | INFO | Navigated to extract view
+2026-06-11 16:18:33,529 | INFO | Navigated to merge view
+2026-06-11 16:18:39,079 | INFO | Navigated to about view
+2026-06-11 16:18:54,913 | INFO | Navigated to merge view
+2026-06-11 16:18:57,546 | INFO | Navigated to about view
+2026-06-11 19:37:03,158 | INFO | Navigated to merge view
+2026-06-12 00:50:34,024 | INFO | Drag-and-drop binding could not be configured for the merge list.
+2026-06-12 00:50:34,025 | INFO | Navigated to merge view
+2026-06-12 00:51:34,783 | INFO | Selected file for merge: /Users/shubhamsharma/Downloads/Aden 📍 Chandigarh.docx.pdf
+2026-06-12 00:51:34,786 | INFO | Selected file for merge: /Users/shubhamsharma/Downloads/FoodieHub_Full_Technical_Documentation.pdf
+2026-06-12 00:51:42,319 | INFO | Merge requested for 2 file(s).
+2026-06-12 00:51:42,330 | INFO | Merging input file: /Users/shubhamsharma/Downloads/Aden 📍 Chandigarh.docx.pdf
+2026-06-12 00:51:42,344 | INFO | Merging input file: /Users/shubhamsharma/Downloads/FoodieHub_Full_Technical_Documentation.pdf
+2026-06-12 00:51:42,376 | INFO | Merge completed: /Users/shubhamsharma/Downloads/merged_document.pdf
+2026-06-12 00:51:46,783 | INFO | Merge completed successfully: /Users/shubhamsharma/Downloads/merged_document.pdf
+2026-06-12 00:52:30,488 | INFO | Navigated to extract view
+2026-06-12 00:52:51,688 | INFO | Selected file for extraction: /Users/shubhamsharma/Downloads/FoodieHub_Full_Technical_Documentation.pdf
+2026-06-12 00:53:07,518 | INFO | Extraction requested for /Users/shubhamsharma/Downloads/FoodieHub_Full_Technical_Documentation.pdf with page spec '2'.
+2026-06-12 00:53:07,532 | INFO | Extraction completed: /Users/shubhamsharma/Downloads/FoodieHub_Full_Technical_Documentation.pdf -> /Users/shubhamsharma/Downloads/extracted_pages.pdf
+2026-06-12 00:53:10,218 | INFO | Extraction completed successfully: /Users/shubhamsharma/Downloads/extracted_pages.pdf
+2026-06-12 00:55:56,277 | INFO | Navigated to merge view
+2026-06-12 00:55:56,369 | INFO | Navigated to merge view
+2026-06-12 00:56:24,411 | INFO | Navigated to about view
